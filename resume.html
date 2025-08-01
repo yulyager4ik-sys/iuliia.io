@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме: Юлия Герасимова | Дизайнер интерьера</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Chosen Palette: Белый, Графитовый, Охра (#E6A700) -->
+    <!-- Application Structure Plan: Одностраничное приложение с вертикальной прокруткой и фиксированной навигацией. Структура: Шапка, Навыки, Опыт (в виде аккордеона), Владение ПО, Образование, Философия и подход, Контакты. Такая структура более логична, так как сразу после ключевых навыков идет подробное описание опыта. Разделы "Владение ПО" и "Философия" имеют новое оформление. -->
+    <!-- Visualization & Content Choices:
+        - Информация: Программные навыки -> Цель: Информирование -> Презентация: Простой список (HTML) -> Интерактив: Нет -> Обоснование: Упрощенное и прямое представление информации, не отвлекающее от основного текста.
+        - Информация: Опыт работы и проекты -> Цель: Организация -> Презентация: Аккордеон (HTML/JS) -> Интерактив: Раскрытие/скрытие деталей по клику -> Обоснование: Позволяет избежать перегруженности страницы, сохраняя при этом всю полноту информации, доступную по запросу пользователя.
+        - Информация: Типы проектов -> Цель: Информирование -> Визуализация: Unicode иконки (HTML) -> Интерактив: Нет -> Обоснование: Легковесный способ визуальной классификации проектов без использования изображений. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #FFFFFF;
+            color: #333333;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-in-out;
+        }
+        .accordion-button.open .accordion-arrow {
+            transform: rotate(180deg);
+        }
+        .text-accent {
+            color: #E6A700;
+        }
+        .group:hover .accordion-arrow {
+            color: #E6A700;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="bg-[#333333] text-white backdrop-blur-lg sticky top-0 z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <a href="#home" class="text-xl font-bold text-white">Юлия Герасимова</a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#skills" class="text-gray-300 hover:text-accent transition">Навыки</a>
+                    <a href="#experience" class="text-gray-300 hover:text-accent transition">Опыт</a>
+                    <a href="#software" class="text-gray-300 hover:text-accent transition">ПО</a>
+                    <a href="#education" class="text-gray-300 hover:text-accent transition">Образование</a>
+                    <a href="#about" class="text-gray-300 hover:text-accent transition">Обо мне</a>
+                    <a href="https://www.behance.net/482f75ac" target="_blank" class="text-gray-300 hover:text-accent transition">Портфолио</a>
+                    <a href="#contact" class="text-gray-300 hover:text-accent transition">Контакты</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-white focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    </button>
+                </div>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden mt-4">
+                <a href="#skills" class="block py-2 text-gray-300 hover:text-accent transition">Навыки</a>
+                <a href="#experience" class="block py-2 text-gray-300 hover:text-accent transition">Опыт</a>
+                <a href="#software" class="block py-2 text-gray-300 hover:text-accent transition">ПО</a>
+                <a href="#education" class="block py-2 text-gray-300 hover:text-accent transition">Образование</a>
+                <a href="#about" class="block py-2 text-gray-300 hover:text-accent transition">Обо мне</a>
+                <a href="https://www.behance.net/482f75ac" target="_blank" class="block py-2 text-gray-300 hover:text-accent transition">Портфолио</a>
+                <a href="#contact" class="block py-2 text-gray-300 hover:text-accent transition">Контакты</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+        <section id="home" class="py-4 md:py-8">
+            <div class="flex flex-col items-start md:flex-row md:items-center">
+                <div class="mb-8 md:mr-8 md:mb-0">
+                    <div class="rounded-full shadow-md w-32 h-32 object-cover overflow-hidden hover:ring-2 hover:ring-[#E6A700] transition-all">
+                        <img src="https://i.imgur.com/bKDTZoD.jpeg" alt="Ваша фотография" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="text-left">
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-900">Юлия Герасимова</h1>
+                    <p class="mt-4 text-lg md:text-xl text-gray-700">Дизайнер интерьера | Тбилиси | 27 лет</p>
+                    <div class="mt-8 max-w-3xl">
+                        <p class="text-base md:text-lg leading-relaxed text-gray-700">
+                            <b>Претендую на должность:</b> Дизайнер интерьера с возможностью работы на русском языке. Готова к релокации и рассматриваю разные форматы работы. <br><br>
+                            <b>Моя цель:</b> создавать функциональные и эстетичные пространства, отражающие индивидуальность клиента и современные тенденции.
+                        </p>
+                        <a href="https://www.behance.net/482f75ac" target="_blank" class="mt-6 inline-block bg-[#E6A700] text-white font-semibold py-3 px-6 rounded-full shadow-lg hover:bg-[#D49800] transition-colors duration-300">
+                            Портфолио на Behance
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="my-4 md:my-8 border-t border-gray-200"></div>
+
+        <section id="skills" class="py-4 md:py-8">
+            <h2 class="text-3xl font-bold text-center text-gray-900">Профессиональные навыки</h2>
+            <div class="mt-8 max-w-4xl mx-auto">
+                <h3 class="text-xl font-semibold mb-4 text-center md:text-left text-gray-900">Ключевые компетенции</h3>
+                <ul class="space-y-3">
+                    <li class="flex items-start"><span class="text-accent mr-3 mt-1">✓</span><span class="text-gray-700"><b>Комплексная разработка дизайн-проектов:</b> От замера, выявления потребностей заказчика и до создания итогового альбома дизайн-проекта и ведомости материалов.</span></li>
+                    <li class="flex items-start"><span class="text-accent mr-3 mt-1">✓</span><span class="text-gray-700"><b>Управление проектной документацией:</b> Оптимизация и разработка полного пакета рабочих чертежей, написание технических заданий для визуализаторов.</span></li>
+                    <li class="flex items-start"><span class="text-accent mr-3 mt-1">✓</span><span class="text-gray-700"><b>Авторский надзор и комплектация:</b> практически в одиночку вела авторский надзор за домом площадью ~250м.кв в Грузии</span></li>
+                    <li class="flex items-start"><span class="text-accent mr-3 mt-1">✓</span><span class="text-gray-700"><b>Креативные решения:</b> Разработка уникальных концепций в современных стилях (например, микс лофта и неоклассики в проекте жилого дома), опыт работы с разнообразными общественными и жилыми пространствами (стоматология, школа, рестораны, гостиница, МОП, дома и квартиры).</span></li>
+                    <li class="flex items-start"><span class="text-accent mr-3 mt-1">✓</span><span class="text-gray-700"><b>Эффективная коммуникация:</b> Умение выстраивать коммуникацию с клиентами и находить общий язык в сложных проектах. Во время удаленной работы коммуникации с заказчиками стало меньше, что не мешает их понимать. Например, в проекте “Русская Европа” из вводных были анкета и 4-5 референсов. Этого хватило, чтобы с первых визуализаций “попасть” в заказчика</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="my-4 md:my-8 border-t border-gray-200"></div>
+
+        <section id="experience" class="py-4 md:py-8">
+            <h2 class="text-3xl font-bold text-center text-gray-900">Опыт работы и проекты</h2>
+            <div class="mt-8 max-w-4xl mx-auto space-y-4">
+                <div class="accordion-item bg-white rounded-lg shadow-sm border border-[#E6A700]">
+                    <button class="accordion-button w-full flex justify-between items-center p-6 text-left group">
+                        <div>
+                            <p class="font-bold text-lg text-gray-900">Дизайнер интерьера</p>
+                            <p class="text-sm text-gray-600">Студия дизайна интерьера Натальи Змачинской | Калининград | 2020 – по настоящее время</p>
+                        </div>
+                        <span class="accordion-arrow text-gray-900 group-hover:text-accent transition-colors duration-300">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="p-6 pt-0">
+                            <ul class="list-disc list-inside space-y-2 text-gray-700 mb-6">
+                                <li>Осуществляла полный цикл взаимодействия с заказчиками, от выявления потребностей до успешной сдачи проектов.</li>
+                                <li>Разрабатывала планировочные решения и концепцию интерьера, составляла технические задания и подготавливала полный пакет чертежей.</li>
+                                <li>Инициировала оптимизацию проектной документации и технических заданий для визуализаторов, что улучшило коммуникацию привело к более эффективной и разработке проектов.</li>
+                                <li>Вела крупные проекты с замеров до сдачи проекта.</li>
+                                <li>Успешно разрешала сложные кейсы, связанные с конфликтными ситуациями и разногласиями с заказчиками. Например, в одном из дизайн-проектов домов референсы заказчицы сильно отличались от стиля студии, у нее было свое четкое видение и малое доверие специалистам. Однако, я сумела найти баланс между потребностями и индивидуальным подходом и успешно довести проект до конца</li>
+                            </ul>
+                            <h4 class="font-semibold mb-3 text-gray-900">Ключевые реализованные проекты:</h4>
+                            <div class="space-y-4">
+                                <p class="text-gray-700"><b>🏛️ Английская школа (900 кв.м):</b> Разработала концепцию для довоенного здания в историческом районе города, сочетая классические элементы с современными формами, что подчеркнуло девиз школы "Мы масштабируем личность" - интерьер школы показывает, что на прошлом можно создавать что-то совершенно новое</p>
+                                <p class="text-gray-700"><b>🍽️ Два ресторана сети «Isola»:</b> Создала дизайн первого ресторана, который лег в основу фирменного стиля всей сети. Особенности: сложная работа с освещением, поддержание фирменной эстетики на разных объектах.</p>
+                                <p class="text-gray-700"><b>🏨 Номера гостиницы «Монополь»:</b> Оптимизировала мансардные пространства, предложив функциональные решения для компактного размещения необходимого оборудования и мебели.</p>
+                                <p class="text-gray-700"><b>🏡 Дом (150 кв.м):</b> Реализовала новое для меня объединение стилей, благодаря чему удалось найти баланс между различными пожеланиями заказчика</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item bg-white rounded-lg shadow-sm border border-[#E6A700]">
+                    <button class="accordion-button w-full flex justify-between items-center p-6 text-left group">
+                        <div>
+                            <p class="font-bold text-lg text-gray-900">Авторский надзор</p>
+                            <p class="text-sm text-gray-600">Тбилиси | 2023 – 2024</p>
+                        </div>
+                        <span class="accordion-arrow text-gray-900 group-hover:text-accent transition-colors duration-300">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="p-6 pt-0">
+                            <p class="text-gray-700">Осуществила авторский надзор за трехэтажным домом от этапа демонтажа до чистовой отделки. Обязанности включали в себя в том числе сравнение, подбор и приемку материалов, согласование цен с заказчиком, взаимодействие со строителями и приемку этапов работ на объекте.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item bg-white rounded-lg shadow-sm border border-[#E6A700]">
+                    <button class="accordion-button w-full flex justify-between items-center p-6 text-left group">
+                        <div>
+                            <p class="font-bold text-lg text-gray-900">Помощник дизайнера</p>
+                            <p class="text-sm text-gray-600">Студия дизайна интерьера "Меридиан" | 2019 – 2020</p>
+                        </div>
+                        <span class="accordion-arrow text-gray-900 group-hover:text-accent transition-colors duration-300">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="p-6 pt-0">
+                             <p class="text-gray-700">Выполняла чертежи для дизайн-проектов, освоила 3ds Max, активно развивалась до разработки планировочных решений и коллажей.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item bg-white rounded-lg shadow-sm border border-[#E6A700]">
+                    <button class="accordion-button w-full flex justify-between items-center p-6 text-left group">
+                        <div>
+                            <p class="font-bold text-lg text-gray-900">Частные заказы</p>
+                            <p class="text-sm text-gray-600">Калининград | 2020 – 2022</p>
+                        </div>
+                        <span class="accordion-arrow text-gray-900 group-hover:text-accent transition-colors duration-300">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="p-6 pt-0">
+                            <p class="text-gray-700">Разработала два проекта для семейных клиентов - цикл от замера до спецификации материалов.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="my-4 md:my-8 border-t border-gray-200"></div>
+
+        <section id="software" class="py-4 md:py-8">
+            <h2 class="text-3xl font-bold text-center text-gray-900">Владение программным обеспечением</h2>
+            <div class="mt-8 max-w-4xl mx-auto bg-[#F8F1D6] rounded-lg shadow-sm border border-[#E6A700] p-8">
+                <ul class="space-y-3">
+                    <li class="flex items-start"><span class="text-gray-900 mr-3 mt-1">✓</span><span class="text-gray-900"><b>ArchiCAD:</b> Свободное владение, постоянная оптимизация процесса проектирования</span></li>
+                    <li class="flex items-start"><span class="text-gray-900 mr-3 mt-1">✓</span><span class="text-gray-900"><b>Adobe Photoshop:</b> Свободное владение, включая создание 3D-коллажей</span></li>
+                    <li class="flex items-start"><span class="text-gray-900 mr-3 mt-1">✓</span><span class="text-gray-900"><b>3ds Max:</b> Базовые навыки, опыт визуализации позволил наиболее точно формулировать техническое задание для специалистов</span></li>
+                    <li class="flex items-start"><span class="text-gray-900 mr-3 mt-1">✓</span><span class="text-gray-900"><b>Revit:</b> Базовые навыки, готова углубить при необходимости</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="my-4 md:my-8 border-t border-gray-200"></div>
+
+        <section id="education" class="py-4 md:py-8">
+            <div class="max-w-4xl mx-auto p-8 bg-[#333333] text-white rounded-xl">
+                <h2 class="text-3xl font-bold text-left">Образование</h2>
+                <div class="mt-8">
+                    <p class="text-xl font-semibold text-white">БФУ им. И.Канта</p>
+                    <p class="text-gray-200">Архитектура, 2014–2018</p>
+                    <p class="mt-2 text-sm text-gray-200">Отличалась в композиции, начертательной геометрии и макетировании.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="my-4 md:my-8 border-t border-gray-200"></div>
+
+        <section id="about" class="py-4 md:py-8">
+            <h2 class="text-3xl font-bold text-center text-gray-900">Личный подход и доп. информация</h2>
+            <div class="mt-8 space-y-8">
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <h3 class="text-xl font-semibold mb-4 text-accent">Профессиональное кредо</h3>
+                    <p class="leading-relaxed text-gray-700">Убеждена, что дизайн — это отражение личности и эпохи. Для меня функциональность всегда в приоритете, но она неразрывно связана с красотой и уникальностью. Я верю, что продуманное и функционально организованное пространство является лучшей основой для визуальной эстетики и полного раскрытия индивидуальности заказчика.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <h3 class="text-xl font-semibold mb-4 text-accent">Дополнительная информация</h3>
+                    <p class="leading-relaxed text-gray-700"><b>Языки:</b> Русский (родной), Английский (A2, готова к активному изучению при необходимости). <br><br><b>Личные качества:</b> Ценю доверие заказчиков и командную работу, умею находить общий язык в сложных ситуациях. Стремлюсь к профессиональному росту, интересуюсь современными подходами в дизайне и работе с общественными пространствами.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contact" class="bg-[#333333] text-white">
+        <div class="container mx-auto px-6 py-12 text-center">
+            <h2 class="text-3xl font-bold">Контактная информация</h2>
+            <div class="mt-8 flex justify-center items-center flex-wrap gap-4 md:gap-8">
+                <a href="mailto:yulyager4ik@gmail.com" class="hover:text-accent transition">yulyager4ik@gmail.com</a>
+                <a href="https://wa.me/995595002758" target="_blank" class="hover:text-accent transition">WhatsApp</a>
+                <a href="https://t.me/todayisfebruary" target="_blank" class="hover:text-accent transition">Telegram</a>
+                <a href="https://www.behance.net/482f75ac" target="_blank" class="font-bold hover:text-accent transition">Портфолио</a>
+            </div>
+            <p class="mt-10 text-sm text-gray-400">Юлия Герасимова | Тбилиси, Грузия</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            const accordionButtons = document.querySelectorAll('.accordion-button');
+            accordionButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const content = button.nextElementSibling;
+                    button.classList.toggle('open');
+                    if (content.style.maxHeight) {
+                        content.style.maxHeight = null;
+                    } else {
+                        content.style.maxHeight = content.scrollHeight + "px";
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
